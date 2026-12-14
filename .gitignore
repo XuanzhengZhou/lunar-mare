@@ -1,0 +1,15 @@
+/.staging/
+/pv/
+/build/
+/parts/
+/review/
+/media/
+/mare.raw
+*.mp4
+*.mp3
+*.raw
+*.bin
+*.log
+*.bak*
+__pycache__/
+.DS_Store
